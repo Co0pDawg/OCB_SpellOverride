@@ -1,0 +1,10 @@
+## Interface: 120001, 120000
+## Title: OCB Spell Overrides
+## Notes: Per-spell school overrides for OpulentCastingBars. Configure in /ocb options.
+## Author: OCB_SpellOverrides
+## Version: 1.0.0
+## Dependencies: OpulentCastingBars
+## SavedVariables: OCBSpellOverridesDB
+
+OCB_SpellOverride.lua
+OCB_SpellOverride_Options.lua
